@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Pramod Gautam 👋
 
-<!--
-**pramodgautam145/pramodgautam145** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Senior Java Backend Engineer | 10+ Years Experience
 
-Here are some ideas to get you started:
+Building scalable cloud-native microservices and event-driven systems for Banking & Financial Services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- Java 8/11/17/21
+- Spring Boot
+- Microservices
+- Kafka
+- AWS
+- GCP
+- Kubernetes
+- Docker
+- GenAI
+- RAG
+- Spring AI
+
+### Domain Experience
+
+- HSBC
+- Lloyds Banking Group
+- Fidelity International
+- Bupa
+
+### Areas of Expertise
+
+✔ Microservices Architecture
+
+✔ Event Driven Systems
+
+✔ Cloud Native Applications
+
+✔ Kafka Messaging
+
+✔ CI/CD & DevOps
+
+✔ GenAI & RAG Solutions
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/pramod-gautam-90a7689a/
+- GitHub: https://github.com/pramodgautam145
