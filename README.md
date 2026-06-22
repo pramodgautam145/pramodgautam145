@@ -1,4 +1,5 @@
-<img width="1536" height="1024" alt="Image Jun 23, 2026, 01_47_30 AM" src="https://github.com/user-attachments/assets/079ae087-ed60-486d-b2e2-a23a8fe603a4" />
+<img width="1536" height="1024" alt="Image Jun 23, 2026, 02_23_06 AM" src="https://github.com/user-attachments/assets/3e9db5c5-0a1c-45a0-8db2-878b8cf8f7de" />
+
 
 
 # Hi, I'm Pramod Gautam 👋
